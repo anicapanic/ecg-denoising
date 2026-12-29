@@ -1,0 +1,21 @@
+# PhysioNet databases (download separately, see README)
+/data/
+
+# Generated figures and tables
+/rezultati/*.png
+/rezultati/*.xlsx
+/rezultati/eksperiment_probno.*
+/rezultati/st_tacke/
+
+# MATLAB temporary files
+*.asv
+*.m~
+*.autosave
+*.mex*
+slprj/
+
+# Office and operating system files
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
